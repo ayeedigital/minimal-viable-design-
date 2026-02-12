@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AYEEDIGITAL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --green: #00522d;
+            --pink: #db3c8a;
+            --light-pink: #f29ebd;
+            --bg-off-white: #fff8f6;
+        }
+
+        /* Using Space Grotesk/Outfit as fallbacks for Clash Grotesk and Bebas Neue for Beni */
+        .font-heading { font-family: 'Space Grotesk', sans-serif; font-weight: 700; }
+        .font-body { font-family: 'Bebas Neue', cursive; }
+        .font-text { font-family: 'Outfit', sans-serif; }
+
+        @keyframes jiggle {
+            0% { transform: rotate(0deg); }
+            25% { transform: rotate(-1deg); }
+            50% { transform: rotate(1deg); }
+            75% { transform: rotate(-1deg); }
+            100% { transform: rotate(0deg); }
+        }
+
+        .animate-jiggle:hover {
+            animation: jiggle 0.4s ease-in-out infinite;
+        }
+
+        /* Typography scale as requested */
+        .text-h1 { font-size: 20px; }
+        .text-h2 { font-size: 94px; line-height: 0.9; }
+        .text-display-body { font-size: 80px; line-height: 1; }
+
+        body {
+            background-color: var(--bg-off-white);
+            color: var(--green);
+            overflow-x: hidden;
+        }
+
+        .bg-foudre-green { background-color: var(--green); }
+        .text-foudre-green { color: var(--green); }
+        .bg-foudre-pink { background-color: var(--pink); }
+        .text-foudre-pink { color: var(--pink); }
+        .bg-foudre-light-pink { background-color: var(--light-pink); }
+        
+        .transition-transform-smooth {
+            transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-off-white);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--pink);
+            border-radius: 10px;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0"
+  }
+}
+</script>
+</head>
+<body class="antialiased">
+    <div id="root"></div>
+</body>
+</html>
